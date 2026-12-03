@@ -23,3 +23,12 @@ hl.window_rule({
 	match = { class = "com.mitchellh.ghostty" },
 	opacity = "0.85 override 0.85 override",
 })
+
+hl.window_rule({
+	name = "Godot Neovim",
+	match = {
+		class = "godot.nvim",
+	},
+	float = true,
+	size = { 1280, 720 },
+})
